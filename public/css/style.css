@@ -329,3 +329,15 @@ body.exploring .comment { flex-direction: column; gap: 8px; }
   .game-list .list-loader .knight-loader .knight { left: 10px; bottom: 11px; width: 100px; height: 100px; }
   .game-list .list-loader .knight-loader .shadow { left: 22px; bottom: 6px; width: 78px; height: 10px; }
 }
+
+/* phones and small tablets: keep the board on screen while the review scrolls under it */
+@media (max-width: 860px) {
+  .moves { max-height: none; overflow: visible; }
+  .controls button { height: 40px; width: 72px; font-size: 14px; }
+}
+@media (max-width: 860px) and (min-height: 640px) {
+  .board-area { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 6px 0 8px; margin: -6px 0 0; border-bottom: 1px solid var(--line); }
+  /* leave roughly 300px of screen for the review that scrolls under the board */
+  .layout > * { --bs: min(calc(100cqw - 30px), calc(100dvh - 470px)); }
+  .board-area > * { width: calc(var(--bs) + 30px); max-width: 100%; margin-inline: auto; box-sizing: border-box; }
+}

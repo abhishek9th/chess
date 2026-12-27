@@ -489,7 +489,7 @@ function renderComment() {
   const box = $("comment");
   const { evals, review } = state.data;
   if (state.cur === 0) {
-    box.innerHTML = `<div class="txt"><b>Starting position.</b><div class="line">← → step through the game, ↑ ↓ jump to the start or end.</div></div>
+    box.innerHTML = `<div class="txt"><b>Starting position.</b><div class="line">${matchMedia("(pointer: coarse)").matches ? "Tap ◀ ▶ to step through the game, or tap a move in the list." : "← → step through the game, ↑ ↓ jump to the start or end."}</div></div>
       <span class="evalchip">${formatEval(evals[0])}</span>`;
     return;
   }
