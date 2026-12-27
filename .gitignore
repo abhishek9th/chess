@@ -1,0 +1,4 @@
+node_modules/
+# Built from node_modules by scripts/copy-vendor.js during `npm install` (Vercel runs it on deploy)
+public/vendor/
+.claude/

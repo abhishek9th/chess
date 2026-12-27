@@ -1,0 +1,19 @@
+{
+  "name": "chess-analyzer",
+  "version": "1.0.0",
+  "description": "Post-game chess review powered by Stockfish 19",
+  "scripts": {
+    "start": "node server.js",
+    "postinstall": "node scripts/copy-vendor.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "chessground": "^9.2.1",
+    "stockfish": "^19.0.2"
+  },
+  "private": true
+}
